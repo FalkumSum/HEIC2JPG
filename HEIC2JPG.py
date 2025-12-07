@@ -11,7 +11,7 @@ register_heif_opener()
 
 st.set_page_config(page_title="HEIC → JPG Batch Converter", page_icon="🖼")
 
-st.title("🖼 HEIC → JPG Batch Converter")
+st.title("🖼 HEIC → JPG Converter. Lenes og Tinas program")
 st.write(
     "Upload one or more `.heic` / `.heif` images and convert them to `.jpg` in a single click."
 )
